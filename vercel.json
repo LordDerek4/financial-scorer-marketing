@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/lead", "destination": "/api/lead" }
+  ]
+}

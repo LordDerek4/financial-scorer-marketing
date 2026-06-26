@@ -1,0 +1,13 @@
+# Local lead exports
+leads.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Vercel
+.vercel/
+
+# Env/secrets
+.env
+.env.*
